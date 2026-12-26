@@ -208,3 +208,24 @@ body {
   font-size: 1.2rem;
   line-height: 1.5rem
 }
+
+.growth {
+  background-color: var(--purple-500);
+  color: var(--black);
+  border-radius: 15px;
+  padding: 1.5rem;
+  margin: 2rem 1rem;
+  display: grid;
+  place-items: center;
+
+  font-size: .9rem;
+  font-weight: var(--regular);
+  padding: 2rem 4rem;
+}
+
+.growth-p {
+  font-size: 2rem;
+  color: var(--white);
+  line-height: 2rem;
+  text-align: center;
+}

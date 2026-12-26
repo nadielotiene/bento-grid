@@ -156,3 +156,29 @@ body {
   font-size: .9rem;
   font-weight: var(--regular);
 }
+
+.schedule {
+  background-color: var(--yellow-500);
+  color: var(--black);
+  border-radius: 15px;
+  padding: 1.5rem;
+  margin: 2rem 1rem;
+  display: grid;
+  place-items: start;
+  overflow: hidden;
+
+  font-size: .9rem;
+  font-weight: var(--regular);
+}
+
+.subheading {
+  margin: 0 0 1rem;
+}
+
+.schedule-img {
+  width: 70%;
+  transform: translateY(45px);
+  object-fit: cover;
+}
+
+

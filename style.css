@@ -110,10 +110,6 @@ body {
   font-style: normal;
 }
 
-.article {
-
-}
-
 .social {
   background-color: var(--purple-500);
   color: var(--white);
@@ -228,4 +224,29 @@ body {
   color: var(--white);
   line-height: 2rem;
   text-align: center;
+}
+
+.percent {
+  background-color: var(--yellow-100);
+  color: var(--black);
+  border-radius: 15px;
+  padding: 2rem;
+  margin: 1rem;
+  display: grid;
+  place-items: start start;
+}
+
+.subheading-percent {
+  font-size: 3.5rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.percent-p {
+  margin: 0;
+  padding: 1rem 0 1.5rem;
+}
+
+.emojis {
+  width: 165px;
 }

@@ -275,3 +275,25 @@ body {
   width: 190px;
   padding-top: 1.6rem;
 }
+
+.ai-content {
+  background-color: var(--yellow-500);
+  color: var(--black);
+  border-radius: 15px;
+  padding: 2rem;
+  margin: 1rem;
+  display: grid;
+  place-items: start start;
+}
+
+.ai-content-p {
+  font-size: 1.7rem;
+  font-weight: bold;
+  line-height: 1.8rem;
+  padding-bottom: 2rem;
+  margin: 0;
+}
+
+.ai-content-img {
+  width: 220px;
+}
